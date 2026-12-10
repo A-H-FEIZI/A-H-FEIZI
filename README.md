@@ -2,58 +2,62 @@
 
 <img src="./assets/banner.svg" alt="AmirHossein Feizi — Front-end Developer" width="100%" />
 
-[![Instagram](https://img.shields.io/badge/Instagram-a.h.feizii-8b5cf6?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/a.h.feizii/)
-[![Email](https://img.shields.io/badge/Email-Contact-6366f1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a.h.feizi802@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-PRISM4-2563eb?style=for-the-badge)](https://armin-panahi.github.io/PRISM4/)
+[![Instagram](https://img.shields.io/badge/Instagram-171525?style=flat-square&logo=instagram&logoColor=c4b5fd)](https://www.instagram.com/a.h.feizii/) &nbsp; [![Email](https://img.shields.io/badge/Email-171525?style=flat-square&logo=gmail&logoColor=c4b5fd)](mailto:a.h.feizi802@gmail.com) &nbsp; [![Resume](https://img.shields.io/badge/Resume-171525?style=flat-square&logo=readme&logoColor=c4b5fd)](https://armin-panahi.github.io/PRISM4/team/amirhossein-feizi)
 
 </div>
 
-## About me
+## 01 / About
 
-I'm AmirHossein, a computer student and front-end developer passionate about UI design, responsive interfaces and reliable web applications.
+I build web interfaces with a designer's eye and a developer's mindset. Computer student, MCI front-end bootcamp capstone contributor, and an enthusiast of thoughtful UI and reliable engineering.
 
-- React and TypeScript development
-- MCI front-end bootcamp team capstone contributor
-- Interested in reusable components, accessibility, testing and CI/CD
+**Focus:** React · TypeScript · UI design · Accessible interfaces
 
-## Tech stack
+## 02 / Selected work
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,git,github,figma,docker,githubactions,vscode&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Git, GitHub, Figma, Docker, GitHub Actions, VS Code" />
-</div>
+<a href="https://armin-panahi.github.io/PRISM4/"><img src="./assets/prism4.svg" alt="PRISM4 — featured team portfolio" width="100%" /></a>
 
-## Featured projects
+My contributions: reusable blog components, dynamic routes, build-time static HTML, automated tests, Docker and deployment pipelines.
 
-### PRISM4 — Team portfolio
+[Source code](https://github.com/armin-panahi/PRISM4) · [Live website](https://armin-panahi.github.io/PRISM4/) · [My resume](https://armin-panahi.github.io/PRISM4/team/amirhossein-feizi)
 
-A bilingual React and TypeScript portfolio. My contributions focused on blog engineering, build-time static HTML generation, Docker, automated quality checks and CI/CD.
-
-[Live website](https://armin-panahi.github.io/PRISM4/) · [Source code](https://github.com/armin-panahi/PRISM4) · [My resume](https://armin-panahi.github.io/PRISM4/team/amirhossein-feizi)
-
-| Project | Focus |
+| More projects | Focus |
 | --- | --- |
 | [Dry Shop](https://github.com/A-H-FEIZI/dry-shop) | E-commerce interfaces |
 | [Banafsh Restaurant](https://github.com/A-H-FEIZI/Banafsh-restaurant) | Restaurant web interface |
 | [Business Card](https://github.com/A-H-FEIZI/business-card) | Web design practice |
 
-## GitHub activity
+## 03 / Toolkit
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=A-H-FEIZI&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-H-FEIZI&layout=compact&theme=tokyonight&hide_border=true" alt="Repository language statistics" width="39%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=A-H-FEIZI&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" width="100%" />
+
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite&perline=6" alt="HTML, CSS, JavaScript, TypeScript, React, Vite" />
+
+**Design & engineering**
+
+<img src="https://skillicons.dev/icons?i=figma,git,github,docker,githubactions,vscode&perline=6" alt="Figma, Git, GitHub, Docker, GitHub Actions, VS Code" />
+
 </div>
 
-## Let's connect
+## 04 / Activity
 
-Open to front-end opportunities and collaborative projects.
+<div align="center">
 
-- Email: [a.h.feizi802@gmail.com](mailto:a.h.feizi802@gmail.com)
-- Instagram: [@a.h.feizii](https://www.instagram.com/a.h.feizii/)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=A-H-FEIZI&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=A-H-FEIZI&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-H-FEIZI&layout=compact&theme=tokyonight&hide_border=true" alt="Repository language statistics" width="39%" />
+
+</div>
 
 ---
 
 <div align="center">
+
+**Let's build something meaningful.**
+
+[Email me](mailto:a.h.feizi802@gmail.com) · [Instagram](https://www.instagram.com/a.h.feizii/)
 
 *Always learning. Always building.*
 
