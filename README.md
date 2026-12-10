@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="AmirHossein Feizi — Front-end Developer" width="100%" />
+<img src="./assets/hero-v3.svg" alt="AmirHossein Feizi — Front-end Developer" width="100%" />
 
 [![Instagram](https://img.shields.io/badge/Instagram-171525?style=flat-square&logo=instagram&logoColor=c4b5fd)](https://www.instagram.com/a.h.feizii/) &nbsp; [![Email](https://img.shields.io/badge/Email-171525?style=flat-square&logo=gmail&logoColor=c4b5fd)](mailto:a.h.feizi802@gmail.com) &nbsp; [![Resume](https://img.shields.io/badge/Resume-171525?style=flat-square&logo=readme&logoColor=c4b5fd)](https://armin-panahi.github.io/PRISM4/team/amirhossein-feizi)
 
@@ -8,7 +8,9 @@
 
 ## 01 / About
 
-I build web interfaces with a designer's eye and a developer's mindset. Computer student, MCI front-end bootcamp capstone contributor, and an enthusiast of thoughtful UI and reliable engineering.
+**I enjoy making the web look better and work better.**
+
+Computer student and front-end developer. I learn by building, collaborating and turning ideas into real interfaces. MCI front-end bootcamp capstone contributor.
 
 **Focus:** React · TypeScript · UI design · Accessible interfaces
 
@@ -20,11 +22,11 @@ My contributions: reusable blog components, dynamic routes, build-time static HT
 
 [Source code](https://github.com/armin-panahi/PRISM4) · [Live website](https://armin-panahi.github.io/PRISM4/) · [My resume](https://armin-panahi.github.io/PRISM4/team/amirhossein-feizi)
 
-| More projects | Focus |
-| --- | --- |
-| [Dry Shop](https://github.com/A-H-FEIZI/dry-shop) | E-commerce interfaces |
-| [Banafsh Restaurant](https://github.com/A-H-FEIZI/Banafsh-restaurant) | Restaurant web interface |
-| [Business Card](https://github.com/A-H-FEIZI/business-card) | Web design practice |
+<a href="https://github.com/A-H-FEIZI/dry-shop"><img src="./assets/dry-shop-card.svg" width="100%" alt="Dry Shop — e-commerce interface" /></a>
+
+<a href="https://github.com/A-H-FEIZI/Banafsh-restaurant"><img src="./assets/banafsh-card.svg" width="100%" alt="Banafsh Restaurant — web interface" /></a>
+
+<a href="https://github.com/A-H-FEIZI/business-card"><img src="./assets/business-card-card.svg" width="100%" alt="Business Card — personal web design" /></a>
 
 ## 03 / Toolkit
 
