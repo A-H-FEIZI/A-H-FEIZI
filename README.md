@@ -22,7 +22,9 @@ My contributions: reusable blog components, dynamic routes, build-time static HT
 
 [Source code](https://github.com/armin-panahi/PRISM4) · [Live website](https://armin-panahi.github.io/PRISM4/) · [My resume](https://armin-panahi.github.io/PRISM4/team/amirhossein-feizi)
 
-<a href="https://github.com/A-H-FEIZI/dry-shop"><img src="./assets/dry-shop-card.svg" width="100%" alt="Dry Shop — e-commerce interface" /></a>
+<a href="https://dry-shop-sepia.vercel.app/"><img src="./assets/dry-shop-card.svg" width="100%" alt="Dry Shop — open live e-commerce demo" /></a>
+
+[Live Demo](https://dry-shop-sepia.vercel.app/) · [Source Code](https://github.com/A-H-FEIZI/dry-shop)
 
 <a href="https://github.com/A-H-FEIZI/Banafsh-restaurant"><img src="./assets/banafsh-card.svg" width="100%" alt="Banafsh Restaurant — web interface" /></a>
 
